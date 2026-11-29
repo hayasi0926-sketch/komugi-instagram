@@ -1,0 +1,64 @@
+{
+  "video_slug": "thank_you_message",
+  "video_title": "お祝いやお礼の言葉を考えてもらう",
+  "caption": "お祝いやお礼のメッセージ、どう書けばいいか悩むこと、ない？💌\n\n実はそれ、AIに頼むと、言葉の候補をいくつも出してくれるなんです。\n\n📝 メッセージを頼むときのコツ\n・相手との関係と、どんな場面かを伝える\n・伝えたい思い出や気持ちを一つ入れる\n・最後は自分の言葉に直して送る\n\n自分らしい一言を足すと、気持ちが伝わります🐾\n\n保存しておいて、次にメッセージを書くときの参考にしてね！",
+  "hashtags": "#AI活用術 #ChatGPT活用 #プロンプトのコツ #こむぎ #いぬすたぐらむ",
+  "script": [
+    {
+      "id": "hook",
+      "section": "hook",
+      "narration": "お祝いやお礼のメッセージ、どう書けばいいか悩むこと、ない？",
+      "screen_text": "なんて書けば\nいいかな？",
+      "bg_color": "0xFF6F61"
+    },
+    {
+      "id": "problem_1",
+      "section": "problem",
+      "narration": "気持ちはあるのに、いざ書こうとすると言葉が出てこないこと、あるよね。",
+      "screen_text": null,
+      "bg_color": "0x4A90D9"
+    },
+    {
+      "id": "problem_2",
+      "section": "problem",
+      "narration": "実は、エーアイに頼むと、言葉の候補をいくつも出してくれるんだよね。",
+      "screen_text": "言葉の候補をくれる",
+      "bg_color": "0x4A90D9"
+    },
+    {
+      "id": "example_1",
+      "section": "example",
+      "narration": "コツは、相手との関係と、どんな場面のメッセージかを伝えること。",
+      "screen_text": "関係と場面を伝える",
+      "bg_color": "0x3FB68A"
+    },
+    {
+      "id": "example_2",
+      "section": "example",
+      "narration": "一緒の思い出や、伝えたい気持ちを一つ入れると、温かい文になるよ。",
+      "screen_text": "思い出を一つ入れる",
+      "bg_color": "0x3FB68A"
+    },
+    {
+      "id": "example_3",
+      "section": "example",
+      "narration": "送る前には、自分の言葉に少し直してから送ってね。",
+      "screen_text": "自分の言葉に直す",
+      "bg_color": "0x3FB68A"
+    },
+    {
+      "id": "conclusion",
+      "section": "conclusion",
+      "narration": "つまり、候補を参考にして自分らしさを足すと、気持ちが伝わるんだよね。",
+      "screen_text": "自分らしさを足そう！",
+      "bg_color": "0x8B6FD9"
+    },
+    {
+      "id": "cta",
+      "section": "cta",
+      "narration": "今日から使えるから、忘れないうちに保存しといてね！",
+      "screen_text": "保存して\n後で見返してね",
+      "bg_color": "0xFF6F61"
+    }
+  ]
+}

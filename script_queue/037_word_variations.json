@@ -1,0 +1,64 @@
+{
+  "video_slug": "word_variations",
+  "video_title": "言いかえの言葉を出してもらう",
+  "caption": "文章を書いていて、同じ言葉ばかり使ってしまうこと、ない？✏️\n\n実はそれ、AIに頼むと、言いかえの言葉をいくつも出してくれるなんです。\n\n📝 言いかえを頼むときのコツ\n・言いかえたい言葉と、使う文をそのまま見せる\n・「やわらかく」「かしこまって」など雰囲気を伝える\n・候補の中から、自分に合うものを選ぶ\n\n言葉の引き出しが増えると、文章がぐっと読みやすくなります🐾\n\n保存しておいて、次に文章を書くときの参考にしてね！",
+  "hashtags": "#AI活用術 #ChatGPT活用 #プロンプトのコツ #こむぎ #いぬすたぐらむ",
+  "script": [
+    {
+      "id": "hook",
+      "section": "hook",
+      "narration": "文章を書いていて、同じ言葉ばかり使ってしまうこと、ない？",
+      "screen_text": "同じ言葉\nばかりかも？",
+      "bg_color": "0xFF6F61"
+    },
+    {
+      "id": "problem_1",
+      "section": "problem",
+      "narration": "ほかの言い方を考えても、なかなかいい言葉が浮かばないこと、あるよね。",
+      "screen_text": null,
+      "bg_color": "0x4A90D9"
+    },
+    {
+      "id": "problem_2",
+      "section": "problem",
+      "narration": "実は、エーアイに頼むと、言いかえの言葉をいくつも出してくれるんだよね。",
+      "screen_text": "言いかえを出してくれる",
+      "bg_color": "0x4A90D9"
+    },
+    {
+      "id": "example_1",
+      "section": "example",
+      "narration": "コツは、言いかえたい言葉と、その言葉を使う文をそのまま見せること。",
+      "screen_text": "使う文ごと見せる",
+      "bg_color": "0x3FB68A"
+    },
+    {
+      "id": "example_2",
+      "section": "example",
+      "narration": "やわらかく、とか、かしこまって、とか、雰囲気も伝えてみてね。",
+      "screen_text": "雰囲気も伝える",
+      "bg_color": "0x3FB68A"
+    },
+    {
+      "id": "example_3",
+      "section": "example",
+      "narration": "出てきた候補の中から、自分の文に合うものを選べばいいよ。",
+      "screen_text": "合うものを選ぶ",
+      "bg_color": "0x3FB68A"
+    },
+    {
+      "id": "conclusion",
+      "section": "conclusion",
+      "narration": "つまり、言葉の引き出しが増えると、文章がぐっと読みやすくなるんだよね。",
+      "screen_text": "言葉の引き出しを\n増やそう！",
+      "bg_color": "0x8B6FD9"
+    },
+    {
+      "id": "cta",
+      "section": "cta",
+      "narration": "今日から使えるから、忘れないうちに保存しといてね！",
+      "screen_text": "保存して\n後で見返してね",
+      "bg_color": "0xFF6F61"
+    }
+  ]
+}

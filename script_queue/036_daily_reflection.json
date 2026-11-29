@@ -1,0 +1,64 @@
+{
+  "video_slug": "daily_reflection",
+  "video_title": "一日のふり返りを手伝ってもらう",
+  "caption": "一日の終わりに、今日何をしたか思い出せないこと、ない？🌙\n\n実はそれ、AIに話しかけると、一日のふり返りを手伝ってくれるなんです。\n\n📝 ふり返りを頼むときのコツ\n・今日あったことを、思いつくまま書く\n・「良かったことを三つ教えて」と頼む\n・明日やりたいことも一緒に考える\n\nふり返ると、毎日の小さな良いことに気づけます🐾\n\n保存しておいて、次に一日をふり返るときの参考にしてね！",
+  "hashtags": "#AI活用術 #ChatGPT活用 #プロンプトのコツ #こむぎ #いぬすたぐらむ",
+  "script": [
+    {
+      "id": "hook",
+      "section": "hook",
+      "narration": "一日の終わりに、今日何をしたか思い出せないこと、ない？",
+      "screen_text": "今日って\n何したっけ？",
+      "bg_color": "0xFF6F61"
+    },
+    {
+      "id": "problem_1",
+      "section": "problem",
+      "narration": "毎日あわただしく過ぎて、気づいたら一週間たっていること、あるよね。",
+      "screen_text": null,
+      "bg_color": "0x4A90D9"
+    },
+    {
+      "id": "problem_2",
+      "section": "problem",
+      "narration": "実は、エーアイに話しかけると、一日のふり返りを手伝ってくれるんだよね。",
+      "screen_text": "ふり返りを手伝う",
+      "bg_color": "0x4A90D9"
+    },
+    {
+      "id": "example_1",
+      "section": "example",
+      "narration": "コツは、今日あったことを、思いつくまま短く書いてみること。",
+      "screen_text": "思いつくまま書く",
+      "bg_color": "0x3FB68A"
+    },
+    {
+      "id": "example_2",
+      "section": "example",
+      "narration": "そのあとに、良かったことを三つ教えて、と頼んでみてね。",
+      "screen_text": "良かったことを三つ",
+      "bg_color": "0x3FB68A"
+    },
+    {
+      "id": "example_3",
+      "section": "example",
+      "narration": "明日やりたいことも一緒に考えると、すっきり眠れるよ。",
+      "screen_text": "明日のことも考える",
+      "bg_color": "0x3FB68A"
+    },
+    {
+      "id": "conclusion",
+      "section": "conclusion",
+      "narration": "つまり、ふり返りをすると、毎日の小さな良いことに気づけるんだよね。",
+      "screen_text": "小さな良いことに\n気づこう！",
+      "bg_color": "0x8B6FD9"
+    },
+    {
+      "id": "cta",
+      "section": "cta",
+      "narration": "今日から使えるから、忘れないうちに保存しといてね！",
+      "screen_text": "保存して\n後で見返してね",
+      "bg_color": "0xFF6F61"
+    }
+  ]
+}

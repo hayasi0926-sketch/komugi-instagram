@@ -1,0 +1,64 @@
+{
+  "video_slug": "first_step",
+  "video_title": "新しいことの始め方を聞く",
+  "caption": "新しいことを始めたいのに、何からやればいいか分からないこと、ない？🌱\n\n実はそれ、AIに聞くと、最初の一歩を小さく分けて教えてくれるなんです。\n\n📝 始め方を聞くときのコツ\n・やってみたいことと、今の自分の状態を伝える\n・「最初の一週間でやること」のように小さく聞く\n・使える時間も一緒に伝える\n\n小さな一歩なら、気軽に始められます🐾\n\n保存しておいて、次に何かを始めたいときの参考にしてね！",
+  "hashtags": "#AI活用術 #ChatGPT活用 #プロンプトのコツ #こむぎ #いぬすたぐらむ",
+  "script": [
+    {
+      "id": "hook",
+      "section": "hook",
+      "narration": "新しいことを始めたいのに、何からやればいいか分からないこと、ない？",
+      "screen_text": "何から\n始めればいい？",
+      "bg_color": "0xFF6F61"
+    },
+    {
+      "id": "problem_1",
+      "section": "problem",
+      "narration": "やることが多すぎる気がして、なかなか動き出せないこと、あるよね。",
+      "screen_text": null,
+      "bg_color": "0x4A90D9"
+    },
+    {
+      "id": "problem_2",
+      "section": "problem",
+      "narration": "実は、エーアイに聞くと、最初の一歩を小さく分けて教えてくれるんだよね。",
+      "screen_text": "一歩を小さくできる",
+      "bg_color": "0x4A90D9"
+    },
+    {
+      "id": "example_1",
+      "section": "example",
+      "narration": "コツは、やってみたいことと、今の自分がどのくらいできるかを伝えること。",
+      "screen_text": "今の自分を伝える",
+      "bg_color": "0x3FB68A"
+    },
+    {
+      "id": "example_2",
+      "section": "example",
+      "narration": "最初の一週間でやることを教えて、と小さく聞くのもおすすめだよ。",
+      "screen_text": "小さく聞く",
+      "bg_color": "0x3FB68A"
+    },
+    {
+      "id": "example_3",
+      "section": "example",
+      "narration": "一日に使える時間も伝えると、無理のない始め方になるよ。",
+      "screen_text": "使える時間も伝える",
+      "bg_color": "0x3FB68A"
+    },
+    {
+      "id": "conclusion",
+      "section": "conclusion",
+      "narration": "つまり、小さな一歩に分けてもらえば、気軽に始められるんだよね。",
+      "screen_text": "気軽に始めよう！",
+      "bg_color": "0x8B6FD9"
+    },
+    {
+      "id": "cta",
+      "section": "cta",
+      "narration": "今日から使えるから、忘れないうちに保存しといてね！",
+      "screen_text": "保存して\n後で見返してね",
+      "bg_color": "0xFF6F61"
+    }
+  ]
+}

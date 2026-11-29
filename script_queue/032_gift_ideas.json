@@ -1,0 +1,64 @@
+{
+  "video_slug": "gift_ideas",
+  "video_title": "プレゼント選びを相談する",
+  "caption": "プレゼント、何を選べばいいか迷って時間がかかること、ない？🎁\n\n実はそれ、AIに相談すると、選ぶヒントをたくさん出してくれるなんです。\n\n📝 プレゼントを相談するときのコツ\n・渡す相手との関係や、好きなことを伝える\n・だいたいの予算も一緒に伝える\n・候補の中から、最後は自分で選ぶ\n\n相手のことを伝えるほど、ぴったりの案が出てきます🐾\n\n保存しておいて、次にプレゼントに迷ったときの参考にしてね！",
+  "hashtags": "#AI活用術 #ChatGPT活用 #プロンプトのコツ #こむぎ #いぬすたぐらむ",
+  "script": [
+    {
+      "id": "hook",
+      "section": "hook",
+      "narration": "プレゼント選びで、何がいいか迷っちゃうこと、ない？",
+      "screen_text": "プレゼント\n迷ってない？",
+      "bg_color": "0xFF6F61"
+    },
+    {
+      "id": "problem_1",
+      "section": "problem",
+      "narration": "お店を何軒も見て回って、結局決められないこと、あるよね。",
+      "screen_text": null,
+      "bg_color": "0x4A90D9"
+    },
+    {
+      "id": "problem_2",
+      "section": "problem",
+      "narration": "実は、エーアイに相談すると、選ぶヒントをたくさん出してくれるんだよね。",
+      "screen_text": "ヒントをくれる",
+      "bg_color": "0x4A90D9"
+    },
+    {
+      "id": "example_1",
+      "section": "example",
+      "narration": "コツは、渡す相手との関係や、相手の好きなことを伝えること。",
+      "screen_text": "相手のことを伝える",
+      "bg_color": "0x3FB68A"
+    },
+    {
+      "id": "example_2",
+      "section": "example",
+      "narration": "だいたいの予算も一緒に伝えると、選びやすい案が出てくるよ。",
+      "screen_text": "予算も伝える",
+      "bg_color": "0x3FB68A"
+    },
+    {
+      "id": "example_3",
+      "section": "example",
+      "narration": "出てきた候補を見ながら、最後は自分の気持ちで選んでね。",
+      "screen_text": "最後は自分で選ぶ",
+      "bg_color": "0x3FB68A"
+    },
+    {
+      "id": "conclusion",
+      "section": "conclusion",
+      "narration": "つまり、相手のことをくわしく伝えるほど、ぴったりの案が見つかるんだよね。",
+      "screen_text": "くわしく伝えよう！",
+      "bg_color": "0x8B6FD9"
+    },
+    {
+      "id": "cta",
+      "section": "cta",
+      "narration": "今日から使えるから、忘れないうちに保存しといてね！",
+      "screen_text": "保存して\n後で見返してね",
+      "bg_color": "0xFF6F61"
+    }
+  ]
+}

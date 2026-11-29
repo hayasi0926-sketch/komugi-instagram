@@ -1,0 +1,64 @@
+{
+  "video_slug": "save_good_prompts",
+  "video_title": "うまくいった頼み方はメモしておく",
+  "caption": "前にうまくいったAIへの頼み方、次のときに思い出せないこと、ない？📒\n\n実はそれ、うまくいった頼み方は、メモしておくと何度も使えるなんです。\n\n📝 頼み方をメモするときのコツ\n・うまくいったお願いの文を、そのままメモに残す\n・変える部分だけ入れかえて、また使う\n・使いながら、少しずつ良くしていく\n\n自分だけの頼み方集ができると、毎回楽になります🐾\n\n保存しておいて、次にAIにお願いするときの参考にしてね！",
+  "hashtags": "#AI活用術 #ChatGPT活用 #プロンプトのコツ #こむぎ #いぬすたぐらむ",
+  "script": [
+    {
+      "id": "hook",
+      "section": "hook",
+      "narration": "前にうまくいった頼み方、次のときに思い出せないこと、ない？",
+      "screen_text": "あの頼み方\n忘れてない？",
+      "bg_color": "0xFF6F61"
+    },
+    {
+      "id": "problem_1",
+      "section": "problem",
+      "narration": "毎回いちから考えて、同じような文を打つのって、ちょっと大変だよね。",
+      "screen_text": null,
+      "bg_color": "0x4A90D9"
+    },
+    {
+      "id": "problem_2",
+      "section": "problem",
+      "narration": "実は、うまくいった頼み方は、メモしておくと何度も使えるんだよね。",
+      "screen_text": "メモしておく",
+      "bg_color": "0x4A90D9"
+    },
+    {
+      "id": "example_1",
+      "section": "example",
+      "narration": "コツは、うまくいったお願いの文を、そのままスマホのメモに残すこと。",
+      "screen_text": "そのまま残す",
+      "bg_color": "0x3FB68A"
+    },
+    {
+      "id": "example_2",
+      "section": "example",
+      "narration": "次に使うときは、変える部分だけを入れかえれば大丈夫だよ。",
+      "screen_text": "変える所だけ入れかえ",
+      "bg_color": "0x3FB68A"
+    },
+    {
+      "id": "example_3",
+      "section": "example",
+      "narration": "使いながら、もっと良くなる言い方を足していくのもおすすめだよ。",
+      "screen_text": "少しずつ良くする",
+      "bg_color": "0x3FB68A"
+    },
+    {
+      "id": "conclusion",
+      "section": "conclusion",
+      "narration": "つまり、自分だけの頼み方集を作っておくと、毎回楽になるんだよね。",
+      "screen_text": "頼み方集を作ろう！",
+      "bg_color": "0x8B6FD9"
+    },
+    {
+      "id": "cta",
+      "section": "cta",
+      "narration": "今日から使えるから、忘れないうちに保存しといてね！",
+      "screen_text": "保存して\n後で見返してね",
+      "bg_color": "0xFF6F61"
+    }
+  ]
+}

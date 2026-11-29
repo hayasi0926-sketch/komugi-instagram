@@ -1,0 +1,64 @@
+{
+  "video_slug": "check_understanding",
+  "video_title": "分かったつもりを確かめてもらう",
+  "caption": "説明を読んで分かったつもりでも、いざ人に話すとうまく言えないこと、ない？🤔\n\n実はそれ、自分の言葉で説明して、合っているかAIに確かめてもらえるなんです。\n\n📝 理解を確かめるときのコツ\n・分かったことを、自分の言葉で書いてみる\n・「合っているか確かめて」と頼む\n・まちがっていた所は、もう一度説明してもらう\n\n自分で説明してみると、本当に分かったかが見えてきます🐾\n\n保存しておいて、次に何かを勉強するときの参考にしてね！",
+  "hashtags": "#AI活用術 #ChatGPT活用 #プロンプトのコツ #こむぎ #いぬすたぐらむ",
+  "script": [
+    {
+      "id": "hook",
+      "section": "hook",
+      "narration": "説明を読んで分かったつもりでも、人に話すとうまく言えないこと、ない？",
+      "screen_text": "分かった\nつもりかも？",
+      "bg_color": "0xFF6F61"
+    },
+    {
+      "id": "problem_1",
+      "section": "problem",
+      "narration": "読んでいるときは分かった気がするのに、あとで聞かれると困っちゃうよね。",
+      "screen_text": null,
+      "bg_color": "0x4A90D9"
+    },
+    {
+      "id": "problem_2",
+      "section": "problem",
+      "narration": "実は、自分の言葉で説明して、エーアイに確かめてもらうことができるんだよね。",
+      "screen_text": "確かめてもらえる",
+      "bg_color": "0x4A90D9"
+    },
+    {
+      "id": "example_1",
+      "section": "example",
+      "narration": "コツは、分かったことを、自分の言葉で短く書いてみること。",
+      "screen_text": "自分の言葉で書く",
+      "bg_color": "0x3FB68A"
+    },
+    {
+      "id": "example_2",
+      "section": "example",
+      "narration": "そのあとに、この理解で合っているか確かめて、と頼んでみてね。",
+      "screen_text": "合っているか聞く",
+      "bg_color": "0x3FB68A"
+    },
+    {
+      "id": "example_3",
+      "section": "example",
+      "narration": "まちがっていた所は、もう一度ゆっくり説明してもらうといいよ。",
+      "screen_text": "もう一度説明してもらう",
+      "bg_color": "0x3FB68A"
+    },
+    {
+      "id": "conclusion",
+      "section": "conclusion",
+      "narration": "つまり、自分で説明してみると、本当に分かったかが見えてくるんだよね。",
+      "screen_text": "説明して確かめよう！",
+      "bg_color": "0x8B6FD9"
+    },
+    {
+      "id": "cta",
+      "section": "cta",
+      "narration": "今日から使えるから、忘れないうちに保存しといてね！",
+      "screen_text": "保存して\n後で見返してね",
+      "bg_color": "0xFF6F61"
+    }
+  ]
+}

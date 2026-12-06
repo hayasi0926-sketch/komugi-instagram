@@ -1,0 +1,64 @@
+{
+  "video_slug": "tell_your_level",
+  "video_title": "自分のレベルを伝えてから聞く",
+  "caption": "AIの答えが、難しすぎたり簡単すぎたりすること、ない？🤔\n\n実はそれ、自分のレベルを先に伝えるのが大事なんです。\n\n📝 レベルを伝えるときのコツ\n・「初めてです」「少し知っています」と伝える\n・知っていることと知らないことを書く\n・合わなければ「もう少し詳しく」と頼む\n\n自分に合った説明だと、ぐんと分かりやすくなります🐾\n\n保存しておいて、次に新しいことを聞くときの参考にしてね！",
+  "hashtags": "#AI活用術 #ChatGPT活用 #プロンプトのコツ #こむぎ #いぬすたぐらむ",
+  "script": [
+    {
+      "id": "hook",
+      "section": "hook",
+      "narration": "エーアイの答えが、難しすぎたり、簡単すぎたりすること、ない？",
+      "screen_text": "答えが\nむずかしすぎる？",
+      "bg_color": "0xFF6F61"
+    },
+    {
+      "id": "problem_1",
+      "section": "problem",
+      "narration": "こっちがどれくらい知っているか、エーアイには分からないんだよね。",
+      "screen_text": null,
+      "bg_color": "0x4A90D9"
+    },
+    {
+      "id": "problem_2",
+      "section": "problem",
+      "narration": "実は、自分のレベルを先に伝えるだけで、説明がぴったりになるの。",
+      "screen_text": "レベルを先に伝える",
+      "bg_color": "0x4A90D9"
+    },
+    {
+      "id": "example_1",
+      "section": "example",
+      "narration": "コツは、初めてです、とか、少しだけ知っています、と伝えること。",
+      "screen_text": "初めてです、と伝える",
+      "bg_color": "0x3FB68A"
+    },
+    {
+      "id": "example_2",
+      "section": "example",
+      "narration": "知っていることと、知らないことを書いておくと、もっと伝わるよ。",
+      "screen_text": "知ってること・\n知らないこと",
+      "bg_color": "0x3FB68A"
+    },
+    {
+      "id": "example_3",
+      "section": "example",
+      "narration": "合わなかったら、もう少し詳しく、と頼めば大丈夫だよ。",
+      "screen_text": "合わなければ調整",
+      "bg_color": "0x3FB68A"
+    },
+    {
+      "id": "conclusion",
+      "section": "conclusion",
+      "narration": "つまり、自分のことを伝えると、自分に合った説明がもらえるんだよね。",
+      "screen_text": "自分のこと伝えよう！",
+      "bg_color": "0x8B6FD9"
+    },
+    {
+      "id": "cta",
+      "section": "cta",
+      "narration": "今日から使えるから、忘れないうちに保存しといてね！",
+      "screen_text": "保存して\n後で見返してね",
+      "bg_color": "0xFF6F61"
+    }
+  ]
+}

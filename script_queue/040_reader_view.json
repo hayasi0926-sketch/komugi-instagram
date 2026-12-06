@@ -1,0 +1,64 @@
+{
+  "video_slug": "reader_view",
+  "video_title": "相手の気持ちで読んでもらう",
+  "caption": "書いた文章が、相手にどう受け取られるか心配になること、ない？😥\n\n実はそれ、AIに相手の立場で読んでもらうのがおすすめなんです。\n\n📝 相手の気持ちで読んでもらうコツ\n・誰に送る文章かを伝える\n・「受け取った人の気持ちで読んで」と頼む\n・気になる言い方があれば直し方も聞く\n\n送る前に一度読んでもらうと、安心して送れます🐾\n\n保存しておいて、次に大事な文章を送るときの参考にしてね！",
+  "hashtags": "#AI活用術 #ChatGPT活用 #プロンプトのコツ #こむぎ #いぬすたぐらむ",
+  "script": [
+    {
+      "id": "hook",
+      "section": "hook",
+      "narration": "書いた文章が、相手にどう受け取られるか、心配になること、ない？",
+      "screen_text": "相手にどう\n伝わるかな？",
+      "bg_color": "0xFF6F61"
+    },
+    {
+      "id": "problem_1",
+      "section": "problem",
+      "narration": "自分では普通のつもりでも、読む人には冷たく見えることもあるよね。",
+      "screen_text": null,
+      "bg_color": "0x4A90D9"
+    },
+    {
+      "id": "problem_2",
+      "section": "problem",
+      "narration": "実は、エーアイに相手の立場で読んでもらうと、気づけることがあるんだよね。",
+      "screen_text": "相手の立場で読んでもらう",
+      "bg_color": "0x4A90D9"
+    },
+    {
+      "id": "example_1",
+      "section": "example",
+      "narration": "コツは、まず誰に送る文章なのかを、ひとこと伝えること。",
+      "screen_text": "誰に送るか伝える",
+      "bg_color": "0x3FB68A"
+    },
+    {
+      "id": "example_2",
+      "section": "example",
+      "narration": "そのあとに、受け取った人の気持ちで読んでみて、と頼んでね。",
+      "screen_text": "相手の気持ちで\n読んでもらう",
+      "bg_color": "0x3FB68A"
+    },
+    {
+      "id": "example_3",
+      "section": "example",
+      "narration": "気になる言い方があったら、どう直せばいいかも聞いてみてね。",
+      "screen_text": "直し方も聞く",
+      "bg_color": "0x3FB68A"
+    },
+    {
+      "id": "conclusion",
+      "section": "conclusion",
+      "narration": "つまり、送る前に一度読んでもらうと、安心して送れるんだよね。",
+      "screen_text": "送る前に確かめよう！",
+      "bg_color": "0x8B6FD9"
+    },
+    {
+      "id": "cta",
+      "section": "cta",
+      "narration": "今日から使えるから、忘れないうちに保存しといてね！",
+      "screen_text": "保存して\n後で見返してね",
+      "bg_color": "0xFF6F61"
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "video_slug": "organize_notes",
+  "video_title": "バラバラのメモを整理してもらう",
+  "caption": "思いついたことをメモしたのに、あとで見たらバラバラで分からないこと、ない？📝\n\n実はそれ、AIにまとめてもらうのが便利なんです。\n\n📝 メモを整理してもらうコツ\n・メモをそのまま貼りつけて「整理して」と頼む\n・「やることと決まったことに分けて」と伝える\n・大事な情報が抜けていないか自分で確かめる\n\nバラバラのメモも、すっきり見やすくなります🐾\n\n保存しておいて、次にメモがたまったときの参考にしてね！",
+  "hashtags": "#AI活用術 #ChatGPT活用 #プロンプトのコツ #こむぎ #いぬすたぐらむ",
+  "script": [
+    {
+      "id": "hook",
+      "section": "hook",
+      "narration": "思いついたことをメモしたのに、あとで見たらバラバラで分からないこと、ない？",
+      "screen_text": "メモが\nバラバラ…？",
+      "bg_color": "0xFF6F61"
+    },
+    {
+      "id": "problem_1",
+      "section": "problem",
+      "narration": "急いで書いたメモって、順番も言葉もばらばらになりがちだよね。",
+      "screen_text": null,
+      "bg_color": "0x4A90D9"
+    },
+    {
+      "id": "problem_2",
+      "section": "problem",
+      "narration": "実は、エーアイにメモを渡すと、すっきり整理してくれるんだよね。",
+      "screen_text": "メモを整理してもらう",
+      "bg_color": "0x4A90D9"
+    },
+    {
+      "id": "example_1",
+      "section": "example",
+      "narration": "コツは、メモをそのまま貼りつけて、整理して、と頼むこと。",
+      "screen_text": "貼りつけて整理",
+      "bg_color": "0x3FB68A"
+    },
+    {
+      "id": "example_2",
+      "section": "example",
+      "narration": "やることと、決まったことに分けて、と伝えると見やすくなるよ。",
+      "screen_text": "分け方を伝える",
+      "bg_color": "0x3FB68A"
+    },
+    {
+      "id": "example_3",
+      "section": "example",
+      "narration": "整理できたら、大事なことが抜けていないか、自分で確かめてね。",
+      "screen_text": "抜けがないか確かめる",
+      "bg_color": "0x3FB68A"
+    },
+    {
+      "id": "conclusion",
+      "section": "conclusion",
+      "narration": "つまり、バラバラのメモも、頼めばすっきり見やすくなるんだよね。",
+      "screen_text": "メモはまとめてもらおう！",
+      "bg_color": "0x8B6FD9"
+    },
+    {
+      "id": "cta",
+      "section": "cta",
+      "narration": "今日から使えるから、忘れないうちに保存しといてね！",
+      "screen_text": "保存して\n後で見返してね",
+      "bg_color": "0xFF6F61"
+    }
+  ]
+}

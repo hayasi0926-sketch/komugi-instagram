@@ -1,0 +1,64 @@
+{
+  "video_slug": "word_meaning",
+  "video_title": "言葉の意味は例文つきで聞く",
+  "caption": "知らない言葉を調べたのに、意味を読んでもピンとこないこと、ない？🤔\n\n実はそれ、例文つきで聞くのが近道なんです。\n\n📝 言葉の意味を聞くときのコツ\n・「例文もつけて教えて」と頼む\n・どんな場面で使う言葉かも聞く\n・似た言葉とのちがいも聞いてみる\n\n使い方まで分かると、自分でも使えるようになります🐾\n\n保存しておいて、次に知らない言葉に出会ったときの参考にしてね！",
+  "hashtags": "#AI活用術 #ChatGPT活用 #プロンプトのコツ #こむぎ #いぬすたぐらむ",
+  "script": [
+    {
+      "id": "hook",
+      "section": "hook",
+      "narration": "知らない言葉の意味を聞いたのに、説明を読んでもピンとこないこと、ない？",
+      "screen_text": "意味を読んでも\nピンとこない？",
+      "bg_color": "0xFF6F61"
+    },
+    {
+      "id": "problem_1",
+      "section": "problem",
+      "narration": "説明がかたい言葉ばかりだと、結局どう使うのか分からないよね。",
+      "screen_text": null,
+      "bg_color": "0x4A90D9"
+    },
+    {
+      "id": "problem_2",
+      "section": "problem",
+      "narration": "実は、エーアイに例文つきで聞くと、ぐっと分かりやすくなるんだよね。",
+      "screen_text": "例文つきで聞こう",
+      "bg_color": "0x4A90D9"
+    },
+    {
+      "id": "example_1",
+      "section": "example",
+      "narration": "コツは、意味と一緒に、例文もつけて教えて、と頼むこと。",
+      "screen_text": "例文もつけてもらう",
+      "bg_color": "0x3FB68A"
+    },
+    {
+      "id": "example_2",
+      "section": "example",
+      "narration": "どんな場面で使う言葉なのかも聞くと、使いどころが分かるよ。",
+      "screen_text": "使う場面も聞く",
+      "bg_color": "0x3FB68A"
+    },
+    {
+      "id": "example_3",
+      "section": "example",
+      "narration": "似た言葉とのちがいも聞いてみると、もっとはっきりするよ。",
+      "screen_text": "似た言葉と比べる",
+      "bg_color": "0x3FB68A"
+    },
+    {
+      "id": "conclusion",
+      "section": "conclusion",
+      "narration": "つまり、例文で使い方まで分かると、自分でも使えるようになるんだよね。",
+      "screen_text": "例文で覚えよう！",
+      "bg_color": "0x8B6FD9"
+    },
+    {
+      "id": "cta",
+      "section": "cta",
+      "narration": "今日から使えるから、忘れないうちに保存しといてね！",
+      "screen_text": "保存して\n後で見返してね",
+      "bg_color": "0xFF6F61"
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "video_slug": "title_ideas",
+  "video_title": "タイトルや見出しを考えてもらう",
+  "caption": "文章は書けたのに、タイトルがなかなか決まらないこと、ない？✏️\n\n実はそれ、AIに候補を出してもらうのが早いんです。\n\n📝 タイトルを考えてもらうコツ\n・書いた文章や内容をそのまま伝える\n・「タイトルの候補をいくつか出して」と頼む\n・気に入ったものを、自分らしく直す\n\n候補があると、選ぶだけでぐっと楽になります🐾\n\n保存しておいて、次にタイトルに迷ったときの参考にしてね！",
+  "hashtags": "#AI活用術 #ChatGPT活用 #プロンプトのコツ #こむぎ #いぬすたぐらむ",
+  "script": [
+    {
+      "id": "hook",
+      "section": "hook",
+      "narration": "文章は書けたのに、タイトルがなかなか決まらないこと、ない？",
+      "screen_text": "タイトルが\n決まらない？",
+      "bg_color": "0xFF6F61"
+    },
+    {
+      "id": "problem_1",
+      "section": "problem",
+      "narration": "一つに決めようとすると、ずっと悩んで時間がたっちゃうよね。",
+      "screen_text": null,
+      "bg_color": "0x4A90D9"
+    },
+    {
+      "id": "problem_2",
+      "section": "problem",
+      "narration": "実は、エーアイにタイトルの候補を出してもらうと、すぐ決まるんだよね。",
+      "screen_text": "候補を出してもらう",
+      "bg_color": "0x4A90D9"
+    },
+    {
+      "id": "example_1",
+      "section": "example",
+      "narration": "コツは、書いた文章や、伝えたい内容を、そのまま渡すこと。",
+      "screen_text": "内容をそのまま渡す",
+      "bg_color": "0x3FB68A"
+    },
+    {
+      "id": "example_2",
+      "section": "example",
+      "narration": "そのあとに、タイトルの候補をいくつか出して、と頼んでね。",
+      "screen_text": "いくつか出してもらう",
+      "bg_color": "0x3FB68A"
+    },
+    {
+      "id": "example_3",
+      "section": "example",
+      "narration": "気に入ったものがあったら、自分らしい言葉に少し直すといいよ。",
+      "screen_text": "自分らしく直す",
+      "bg_color": "0x3FB68A"
+    },
+    {
+      "id": "conclusion",
+      "section": "conclusion",
+      "narration": "つまり、候補があると、選ぶだけでぐっと楽になるんだよね。",
+      "screen_text": "候補から選ぼう！",
+      "bg_color": "0x8B6FD9"
+    },
+    {
+      "id": "cta",
+      "section": "cta",
+      "narration": "今日から使えるから、忘れないうちに保存しといてね！",
+      "screen_text": "保存して\n後で見返してね",
+      "bg_color": "0xFF6F61"
+    }
+  ]
+}

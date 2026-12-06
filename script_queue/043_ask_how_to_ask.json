@@ -1,0 +1,64 @@
+{
+  "video_slug": "ask_how_to_ask",
+  "video_title": "頼み方に迷ったら聞いてみる",
+  "caption": "AIに何をどう頼めばいいか分からなくて、手が止まること、ない？🤔\n\n実はそれ、頼み方そのものをAIに聞いていいんです。\n\n📝 頼み方を聞くときのコツ\n・やりたいことを、思ったまま書く\n・「どう頼めばいいか教えて」と聞く\n・教わった頼み方で、もう一度お願いする\n\n上手に頼めなくても大丈夫。一緒に考えてもらえます🐾\n\n保存しておいて、次に頼み方に迷ったときの参考にしてね！",
+  "hashtags": "#AI活用術 #ChatGPT活用 #プロンプトのコツ #こむぎ #いぬすたぐらむ",
+  "script": [
+    {
+      "id": "hook",
+      "section": "hook",
+      "narration": "エーアイに何をどう頼めばいいか分からなくて、手が止まること、ない？",
+      "screen_text": "どう頼めば\nいいの？",
+      "bg_color": "0xFF6F61"
+    },
+    {
+      "id": "problem_1",
+      "section": "problem",
+      "narration": "上手に頼まなきゃ、と思うと、なかなか最初の一文が書き出せないよね。",
+      "screen_text": null,
+      "bg_color": "0x4A90D9"
+    },
+    {
+      "id": "problem_2",
+      "section": "problem",
+      "narration": "実は、頼み方そのものを、エーアイに聞いてもいいんだよね。",
+      "screen_text": "頼み方を聞いていい",
+      "bg_color": "0x4A90D9"
+    },
+    {
+      "id": "example_1",
+      "section": "example",
+      "narration": "コツは、やりたいことを、思ったままの言葉で書いてみること。",
+      "screen_text": "思ったまま書く",
+      "bg_color": "0x3FB68A"
+    },
+    {
+      "id": "example_2",
+      "section": "example",
+      "narration": "そのあとに、どう頼めばいいか教えて、と聞いてみてね。",
+      "screen_text": "頼み方を教えてもらう",
+      "bg_color": "0x3FB68A"
+    },
+    {
+      "id": "example_3",
+      "section": "example",
+      "narration": "教えてもらった頼み方で、もう一度お願いしてみるといいよ。",
+      "screen_text": "もう一度お願いする",
+      "bg_color": "0x3FB68A"
+    },
+    {
+      "id": "conclusion",
+      "section": "conclusion",
+      "narration": "つまり、上手に頼めなくても、一緒に考えてもらえば大丈夫なんだよね。",
+      "screen_text": "迷ったら聞こう！",
+      "bg_color": "0x8B6FD9"
+    },
+    {
+      "id": "cta",
+      "section": "cta",
+      "narration": "今日から使えるから、忘れないうちに保存しといてね！",
+      "screen_text": "保存して\n後で見返してね",
+      "bg_color": "0xFF6F61"
+    }
+  ]
+}

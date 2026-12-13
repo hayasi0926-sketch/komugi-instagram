@@ -1,0 +1,64 @@
+{
+  "video_slug": "other_side_opinion",
+  "video_title": "反対の意見も聞いてみる",
+  "caption": "自分の考え、つい「正しい」と思い込んじゃうこと、ない？🤔\n\n実はそれ、AIに反対の立場の意見を聞くと、見え方が変わるんです。\n\n📝 反対の意見を聞くコツ\n・自分の考えをそのまま伝える\n・「反対の立場ならどう考える？」と聞く\n・納得できる点がないか探してみる\n\nいろんな見方を知ると、考えがもっと深まります🐾\n\n保存しておいて、次に考えをまとめるときの参考にしてね！",
+  "hashtags": "#AI活用術 #ChatGPT活用 #プロンプトのコツ #こむぎ #いぬすたぐらむ",
+  "script": [
+    {
+      "id": "hook",
+      "section": "hook",
+      "narration": "自分の考え、つい正しいって思い込んじゃうこと、ない？",
+      "screen_text": "思い込んで\nない？",
+      "bg_color": "0xFF6F61"
+    },
+    {
+      "id": "problem_1",
+      "section": "problem",
+      "narration": "一つの見方だけだと、大事なことを見落としちゃうこともあるよね。",
+      "screen_text": null,
+      "bg_color": "0x4A90D9"
+    },
+    {
+      "id": "problem_2",
+      "section": "problem",
+      "narration": "実は、エーアイに反対の立場の意見を聞くと、見え方が変わるんだよね。",
+      "screen_text": "反対の意見を聞く",
+      "bg_color": "0x4A90D9"
+    },
+    {
+      "id": "example_1",
+      "section": "example",
+      "narration": "コツは、まず今の自分の考えを、そのまま正直に伝えること。",
+      "screen_text": "自分の考えを伝える",
+      "bg_color": "0x3FB68A"
+    },
+    {
+      "id": "example_2",
+      "section": "example",
+      "narration": "そのあとに、反対の立場ならどう考える？って聞いてみてね。",
+      "screen_text": "反対の立場なら？",
+      "bg_color": "0x3FB68A"
+    },
+    {
+      "id": "example_3",
+      "section": "example",
+      "narration": "返ってきた意見に、納得できるところがないか探してみるといいよ。",
+      "screen_text": "納得できる点を探す",
+      "bg_color": "0x3FB68A"
+    },
+    {
+      "id": "conclusion",
+      "section": "conclusion",
+      "narration": "つまり、いろんな見方を知ると、考えがもっと深まるんだよね。",
+      "screen_text": "見方を広げよう！",
+      "bg_color": "0x8B6FD9"
+    },
+    {
+      "id": "cta",
+      "section": "cta",
+      "narration": "今日から使えるから、忘れないうちに保存しといてね！",
+      "screen_text": "保存して\n後で見返してね",
+      "bg_color": "0xFF6F61"
+    }
+  ]
+}

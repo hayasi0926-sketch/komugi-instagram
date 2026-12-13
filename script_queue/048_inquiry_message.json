@@ -1,0 +1,64 @@
+{
+  "video_slug": "inquiry_message",
+  "video_title": "問い合わせの文面を作ってもらう",
+  "caption": "お店や窓口に問い合わせたいのに、文章を書くのがおっくうなこと、ない？✉️\n\n実はそれ、AIに下書きを作ってもらうと早いんです。\n\n📝 問い合わせ文を頼むコツ\n・聞きたいことを箇条書きで伝える\n・「ていねいな問い合わせ文にして」と頼む\n・名前や番号などは、送る前に自分で入れる\n\n下書きがあると、問い合わせのハードルがぐっと下がります🐾\n\n保存しておいて、次に問い合わせをするときの参考にしてね！",
+  "hashtags": "#AI活用術 #ChatGPT活用 #プロンプトのコツ #こむぎ #いぬすたぐらむ",
+  "script": [
+    {
+      "id": "hook",
+      "section": "hook",
+      "narration": "お店や窓口に問い合わせたいのに、文章を書くのがおっくうなこと、ない？",
+      "screen_text": "問い合わせ\nおっくう？",
+      "bg_color": "0xFF6F61"
+    },
+    {
+      "id": "problem_1",
+      "section": "problem",
+      "narration": "失礼がないか気になって、なかなか書き出せないよね。",
+      "screen_text": null,
+      "bg_color": "0x4A90D9"
+    },
+    {
+      "id": "problem_2",
+      "section": "problem",
+      "narration": "実は、エーアイに下書きを作ってもらうと、すぐに送れるんだよね。",
+      "screen_text": "下書きを\n作ってもらう",
+      "bg_color": "0x4A90D9"
+    },
+    {
+      "id": "example_1",
+      "section": "example",
+      "narration": "コツは、聞きたいことを、短く箇条書きで伝えること。",
+      "screen_text": "聞きたいことを伝える",
+      "bg_color": "0x3FB68A"
+    },
+    {
+      "id": "example_2",
+      "section": "example",
+      "narration": "そのあとに、ていねいな問い合わせ文にして、と頼んでみてね。",
+      "screen_text": "ていねいな文にする",
+      "bg_color": "0x3FB68A"
+    },
+    {
+      "id": "example_3",
+      "section": "example",
+      "narration": "名前や番号などの個人の情報は、送る前に自分で書き足すと安心だよ。",
+      "screen_text": "個人情報は自分で",
+      "bg_color": "0x3FB68A"
+    },
+    {
+      "id": "conclusion",
+      "section": "conclusion",
+      "narration": "つまり、下書きがあると、問い合わせのハードルが下がるんだよね。",
+      "screen_text": "気軽に\n問い合わせよう！",
+      "bg_color": "0x8B6FD9"
+    },
+    {
+      "id": "cta",
+      "section": "cta",
+      "narration": "今日から使えるから、忘れないうちに保存しといてね！",
+      "screen_text": "保存して\n後で見返してね",
+      "bg_color": "0xFF6F61"
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "video_slug": "habit_tips",
+  "video_title": "続けたい習慣を相談する",
+  "caption": "始めたことが、なかなか続かないこと、ない？🌱\n\nそんなとき、AIに続け方を相談してみるのもおすすめなんです。\n\n📝 習慣を相談するコツ\n・続けたいことと、今の生活の様子を伝える\n・「無理なく続けるコツを教えて」と頼む\n・できそうなものから一つだけ試す\n\n小さく始めると、続けやすくなります🐾\n\n保存しておいて、次に何かを続けたいときの参考にしてね！",
+  "hashtags": "#AI活用術 #ChatGPT活用 #プロンプトのコツ #こむぎ #いぬすたぐらむ",
+  "script": [
+    {
+      "id": "hook",
+      "section": "hook",
+      "narration": "始めたことが、なかなか続かないこと、ない？",
+      "screen_text": "続かない？",
+      "bg_color": "0xFF6F61"
+    },
+    {
+      "id": "problem_1",
+      "section": "problem",
+      "narration": "最初はやる気があっても、気づいたらやめちゃってるんだよね。",
+      "screen_text": null,
+      "bg_color": "0x4A90D9"
+    },
+    {
+      "id": "problem_2",
+      "section": "problem",
+      "narration": "そんなときは、エーアイに続け方を相談してみるのもおすすめなの。",
+      "screen_text": "続け方を相談する",
+      "bg_color": "0x4A90D9"
+    },
+    {
+      "id": "example_1",
+      "section": "example",
+      "narration": "コツは、続けたいことと、今の生活の様子を一緒に伝えること。",
+      "screen_text": "生活の様子を伝える",
+      "bg_color": "0x3FB68A"
+    },
+    {
+      "id": "example_2",
+      "section": "example",
+      "narration": "そのあとに、無理なく続けるコツを教えて、と頼んでみてね。",
+      "screen_text": "無理のないコツを聞く",
+      "bg_color": "0x3FB68A"
+    },
+    {
+      "id": "example_3",
+      "section": "example",
+      "narration": "出てきた中から、すぐにできそうなものを一つだけ試してみるといいよ。",
+      "screen_text": "一つだけ試す",
+      "bg_color": "0x3FB68A"
+    },
+    {
+      "id": "conclusion",
+      "section": "conclusion",
+      "narration": "つまり、自分に合ったやり方で小さく始めると、続けやすくなるんだよね。",
+      "screen_text": "小さく始めよう！",
+      "bg_color": "0x8B6FD9"
+    },
+    {
+      "id": "cta",
+      "section": "cta",
+      "narration": "今日から使えるから、忘れないうちに保存しといてね！",
+      "screen_text": "保存して\n後で見返してね",
+      "bg_color": "0xFF6F61"
+    }
+  ]
+}

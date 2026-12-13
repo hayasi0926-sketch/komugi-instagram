@@ -1,0 +1,64 @@
+{
+  "video_slug": "conversation_topics",
+  "video_title": "会話のきっかけを考えてもらう",
+  "caption": "久しぶりに会う人と、何を話せばいいか迷うこと、ない？💬\n\n実はそれ、AIに話題の候補を出してもらうと楽になるんです。\n\n📝 話題を考えてもらうコツ\n・相手との関係や、会う場面を伝える\n・「話しやすい話題をいくつか出して」と頼む\n・相手に合いそうなものを選んで使う\n\n話題の引き出しがあると、気持ちに余裕ができます🐾\n\n保存しておいて、次に会話のきっかけに迷ったときの参考にしてね！",
+  "hashtags": "#AI活用術 #ChatGPT活用 #プロンプトのコツ #こむぎ #いぬすたぐらむ",
+  "script": [
+    {
+      "id": "hook",
+      "section": "hook",
+      "narration": "久しぶりに会う人と、何を話せばいいか迷うこと、ない？",
+      "screen_text": "何を話そうか\n迷う？",
+      "bg_color": "0xFF6F61"
+    },
+    {
+      "id": "problem_1",
+      "section": "problem",
+      "narration": "会話が止まったらどうしようって、会う前から緊張しちゃうよね。",
+      "screen_text": null,
+      "bg_color": "0x4A90D9"
+    },
+    {
+      "id": "problem_2",
+      "section": "problem",
+      "narration": "実は、エーアイに話題の候補を出してもらうと、気持ちがぐっと楽になるんだよね。",
+      "screen_text": "話題の候補を\n出してもらう",
+      "bg_color": "0x4A90D9"
+    },
+    {
+      "id": "example_1",
+      "section": "example",
+      "narration": "コツは、相手との関係や、どんな場面で会うのかを伝えること。",
+      "screen_text": "関係と場面を伝える",
+      "bg_color": "0x3FB68A"
+    },
+    {
+      "id": "example_2",
+      "section": "example",
+      "narration": "そのあとに、話しやすい話題をいくつか出して、と頼んでみてね。",
+      "screen_text": "いくつか出してもらう",
+      "bg_color": "0x3FB68A"
+    },
+    {
+      "id": "example_3",
+      "section": "example",
+      "narration": "出てきた中から、相手に合いそうなものを選んで使うといいよ。",
+      "screen_text": "相手に合うものを選ぶ",
+      "bg_color": "0x3FB68A"
+    },
+    {
+      "id": "conclusion",
+      "section": "conclusion",
+      "narration": "つまり、話題の引き出しがあると、会話にも余裕ができるんだよね。",
+      "screen_text": "引き出しを\n増やそう！",
+      "bg_color": "0x8B6FD9"
+    },
+    {
+      "id": "cta",
+      "section": "cta",
+      "narration": "今日から使えるから、忘れないうちに保存しといてね！",
+      "screen_text": "保存して\n後で見返してね",
+      "bg_color": "0xFF6F61"
+    }
+  ]
+}

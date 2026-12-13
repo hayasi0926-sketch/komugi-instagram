@@ -1,0 +1,64 @@
+{
+  "video_slug": "looks_real_caution",
+  "video_title": "本物そっくりの画像や文章に気をつける",
+  "caption": "ネットで見た写真や文章、全部本物だと思ってない？📱\n\n実はそれ、AIで作られたものかもしれないんです。\n\n📝 見分けるときに気をつけたいこと\n・すぐに信じず、ひと呼吸おく\n・どこが出している情報か確かめる\n・広める前に、ほかの情報とも見比べる\n\n落ち着いて確かめるクセが、自分を守ってくれます🐾\n\n保存しておいて、次に気になる情報を見たときの参考にしてね！",
+  "hashtags": "#AI活用術 #ChatGPT活用 #プロンプトのコツ #こむぎ #いぬすたぐらむ",
+  "script": [
+    {
+      "id": "hook",
+      "section": "hook",
+      "narration": "ネットで見た写真や文章、全部本物だと思ってない？",
+      "screen_text": "それ本物？",
+      "bg_color": "0xFF6F61"
+    },
+    {
+      "id": "problem_1",
+      "section": "problem",
+      "narration": "最近は、エーアイで本物そっくりの画像や文章が作れちゃうんだよね。",
+      "screen_text": null,
+      "bg_color": "0x4A90D9"
+    },
+    {
+      "id": "problem_2",
+      "section": "problem",
+      "narration": "だから、見た目がそれっぽくても、本当にあったこととは限らないの。",
+      "screen_text": "見た目にだまされない",
+      "bg_color": "0x4A90D9"
+    },
+    {
+      "id": "example_1",
+      "section": "example",
+      "narration": "まずは、びっくりする情報ほど、すぐに信じずにひと呼吸おいてね。",
+      "screen_text": "ひと呼吸おく",
+      "bg_color": "0x3FB68A"
+    },
+    {
+      "id": "example_2",
+      "section": "example",
+      "narration": "次に、どこが出している情報なのか、出どころを確かめてみて。",
+      "screen_text": "出どころを確かめる",
+      "bg_color": "0x3FB68A"
+    },
+    {
+      "id": "example_3",
+      "section": "example",
+      "narration": "誰かに広める前に、ほかの情報とも見比べてみると安心だよ。",
+      "screen_text": "広める前に見比べる",
+      "bg_color": "0x3FB68A"
+    },
+    {
+      "id": "conclusion",
+      "section": "conclusion",
+      "narration": "つまり、落ち着いて確かめるクセが、自分を守ってくれるんだよね。",
+      "screen_text": "落ち着いて\n確かめよう！",
+      "bg_color": "0x8B6FD9"
+    },
+    {
+      "id": "cta",
+      "section": "cta",
+      "narration": "今日から使えるから、忘れないうちに保存しといてね！",
+      "screen_text": "保存して\n後で見返してね",
+      "bg_color": "0xFF6F61"
+    }
+  ]
+}

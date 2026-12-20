@@ -1,0 +1,64 @@
+{
+  "video_slug": "find_the_name",
+  "video_title": "名前が分からないものを聞く",
+  "caption": "見たことはあるのに、名前が出てこないもの、ない？🤔\n\n実はそれ、AIに特徴を伝えると、名前の候補を出してもらえるなんです。\n\n📝 名前を探すコツ\n・形や色、どこで見かけたかを書く\n・「考えられる名前をいくつか教えて」と頼む\n・候補の名前で調べて、合っているか確かめる\n\n名前が分からなくても、探す手がかりは作れます🐾\n\n保存しておいて、次に名前が出てこないときの参考にしてね！",
+  "hashtags": "#AI活用術 #ChatGPT活用 #プロンプトのコツ #こむぎ #いぬすたぐらむ",
+  "script": [
+    {
+      "id": "hook",
+      "section": "hook",
+      "narration": "見たことはあるのに、名前が出てこないもの、ない？",
+      "screen_text": "名前が\n出てこない？",
+      "bg_color": "0xFF6F61"
+    },
+    {
+      "id": "problem_1",
+      "section": "problem",
+      "narration": "名前が分からないと、調べたくても、なにで探せばいいか困るんだよね。",
+      "screen_text": null,
+      "bg_color": "0x4A90D9"
+    },
+    {
+      "id": "problem_2",
+      "section": "problem",
+      "narration": "そんなときは、エーアイに、特徴を伝えて聞いてみるといいの。",
+      "screen_text": "特徴を伝えて聞く",
+      "bg_color": "0x4A90D9"
+    },
+    {
+      "id": "example_1",
+      "section": "example",
+      "narration": "形や色、大きさ、どこで見かけたかを、思い出せるだけ書いてみてね。",
+      "screen_text": "形・色・場所を書く",
+      "bg_color": "0x3FB68A"
+    },
+    {
+      "id": "example_2",
+      "section": "example",
+      "narration": "考えられる名前をいくつか教えて、と頼むと、候補を出してくれるよ。",
+      "screen_text": "候補をいくつか出す",
+      "bg_color": "0x3FB68A"
+    },
+    {
+      "id": "example_3",
+      "section": "example",
+      "narration": "候補が出たら、その名前で調べて、本当に合っているか確かめてね。",
+      "screen_text": "名前で調べて確かめる",
+      "bg_color": "0x3FB68A"
+    },
+    {
+      "id": "conclusion",
+      "section": "conclusion",
+      "narration": "つまり、名前が分からなくても、探す手がかりは作れるんだよね。",
+      "screen_text": "特徴から\n名前を探そう！",
+      "bg_color": "0x8B6FD9"
+    },
+    {
+      "id": "cta",
+      "section": "cta",
+      "narration": "今日から使えるから、忘れないうちに保存しといてね！",
+      "screen_text": "保存して\n後で見返してね",
+      "bg_color": "0xFF6F61"
+    }
+  ]
+}

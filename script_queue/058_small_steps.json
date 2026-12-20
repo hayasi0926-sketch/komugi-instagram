@@ -1,0 +1,64 @@
+{
+  "video_slug": "small_steps",
+  "video_title": "大きな作業を小さく分けてもらう",
+  "caption": "やらなきゃいけないのに、大きすぎて手がつけられないこと、ない？😵\n\n実はそれ、AIに小さな作業に分けてもらうと、始めやすくなるなんです。\n\n📝 作業を分けるコツ\n・「すぐにできるくらいの作業に分けて」と頼む\n・いちばん簡単なものから一つだけやってみる\n・合わなければ「もっと細かく」と頼む\n\n小さく分ければ、大きな作業も一歩ずつ進められます🐾\n\n保存しておいて、次に大きな作業を始めるときの参考にしてね！",
+  "hashtags": "#AI活用術 #ChatGPT活用 #プロンプトのコツ #こむぎ #いぬすたぐらむ",
+  "script": [
+    {
+      "id": "hook",
+      "section": "hook",
+      "narration": "やらなきゃいけないのに、大きすぎて手がつけられないこと、ない？",
+      "screen_text": "大きすぎて\n手がつかない？",
+      "bg_color": "0xFF6F61"
+    },
+    {
+      "id": "problem_1",
+      "section": "problem",
+      "narration": "どこから始めればいいか分からなくて、つい後回しにしちゃうんだよね。",
+      "screen_text": null,
+      "bg_color": "0x4A90D9"
+    },
+    {
+      "id": "problem_2",
+      "section": "problem",
+      "narration": "そんなときは、エーアイに、小さな作業に分けてもらうといいの。",
+      "screen_text": "小さく分けてもらう",
+      "bg_color": "0x4A90D9"
+    },
+    {
+      "id": "example_1",
+      "section": "example",
+      "narration": "たとえば、部屋の片付けを、すぐにできるくらいの作業に分けて、と頼んでみてね。",
+      "screen_text": "すぐできる作業に",
+      "bg_color": "0x3FB68A"
+    },
+    {
+      "id": "example_2",
+      "section": "example",
+      "narration": "分けてもらったら、いちばん簡単なものから一つだけやってみてね。",
+      "screen_text": "簡単なものから一つ",
+      "bg_color": "0x3FB68A"
+    },
+    {
+      "id": "example_3",
+      "section": "example",
+      "narration": "自分に合わなければ、もっと細かく、と頼めば、作り直してくれるよ。",
+      "screen_text": "もっと細かく",
+      "bg_color": "0x3FB68A"
+    },
+    {
+      "id": "conclusion",
+      "section": "conclusion",
+      "narration": "つまり、小さく分ければ、大きな作業も一歩ずつ進められるんだよね。",
+      "screen_text": "小さく分けて\n一歩ずつ！",
+      "bg_color": "0x8B6FD9"
+    },
+    {
+      "id": "cta",
+      "section": "cta",
+      "narration": "今日から使えるから、忘れないうちに保存しといてね！",
+      "screen_text": "保存して\n後で見返してね",
+      "bg_color": "0xFF6F61"
+    }
+  ]
+}

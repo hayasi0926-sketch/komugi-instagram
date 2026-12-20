@@ -1,0 +1,64 @@
+{
+  "video_slug": "compare_points",
+  "video_title": "選ぶときのチェックポイントを聞く",
+  "caption": "買い物で、どれを選べばいいか分からなくなること、ない？🛒\n\n実はそれ、AIに「選ぶときのチェックポイント」を聞くと、比べ方が分かるなんです。\n\n📝 選び方を聞くコツ\n・「選ぶときに見るところを教えて」と聞く\n・使う人数や予算など、自分の条件も伝える\n・値段や細かい性能は、お店や公式の情報で確かめる\n\n比べ方が分かれば、自分に合うものを選びやすくなります🐾\n\n保存しておいて、次に買い物で迷ったときの参考にしてね！",
+  "hashtags": "#AI活用術 #ChatGPT活用 #プロンプトのコツ #こむぎ #いぬすたぐらむ",
+  "script": [
+    {
+      "id": "hook",
+      "section": "hook",
+      "narration": "買い物で、どれを選べばいいか分からなくなること、ない？",
+      "screen_text": "どれを選べば\nいいか分からない？",
+      "bg_color": "0xFF6F61"
+    },
+    {
+      "id": "problem_1",
+      "section": "problem",
+      "narration": "種類が多すぎると、なにを比べればいいのかも分からないんだよね。",
+      "screen_text": null,
+      "bg_color": "0x4A90D9"
+    },
+    {
+      "id": "problem_2",
+      "section": "problem",
+      "narration": "そんなときは、エーアイに、選ぶときのチェックポイントを聞いてみてね。",
+      "screen_text": "チェックポイントを聞く",
+      "bg_color": "0x4A90D9"
+    },
+    {
+      "id": "example_1",
+      "section": "example",
+      "narration": "たとえば、はじめて炊飯器を選ぶなら、見るところを教えて、と聞くの。",
+      "screen_text": "見るところを教えて",
+      "bg_color": "0x3FB68A"
+    },
+    {
+      "id": "example_2",
+      "section": "example",
+      "narration": "使う人数や予算など、自分の条件も伝えると、ポイントがしぼれるよ。",
+      "screen_text": "自分の条件も伝える",
+      "bg_color": "0x3FB68A"
+    },
+    {
+      "id": "example_3",
+      "section": "example",
+      "narration": "ただ、値段や細かい性能は変わるから、お店や公式の情報で確かめてね。",
+      "screen_text": "値段や性能は確かめる",
+      "bg_color": "0x3FB68A"
+    },
+    {
+      "id": "conclusion",
+      "section": "conclusion",
+      "narration": "つまり、比べ方が分かれば、自分に合うものを選びやすくなるんだよね。",
+      "screen_text": "比べ方を知って\n選びやすく！",
+      "bg_color": "0x8B6FD9"
+    },
+    {
+      "id": "cta",
+      "section": "cta",
+      "narration": "今日から使えるから、忘れないうちに保存しといてね！",
+      "screen_text": "保存して\n後で見返してね",
+      "bg_color": "0xFF6F61"
+    }
+  ]
+}

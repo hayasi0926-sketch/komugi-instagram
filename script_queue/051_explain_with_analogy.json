@@ -1,0 +1,64 @@
+{
+  "video_slug": "explain_with_analogy",
+  "video_title": "たとえ話で説明してもらう",
+  "caption": "説明を読んでも、むずかしくてピンとこないこと、ない？🤔\n\n実はそれ、AIに「たとえ話で説明して」と頼むと、ぐっと分かりやすくなるなんです。\n\n📝 たとえ話で聞くコツ\n・「身近なものにたとえて」と付け足す\n・料理や買い物など、好きなことにたとえてもらう\n・細かいところは元の説明で確かめる\n\nたとえ話は、むずかしいことへの入り口になってくれます🐾\n\n保存しておいて、次にむずかしい説明を読むときの参考にしてね！",
+  "hashtags": "#AI活用術 #ChatGPT活用 #プロンプトのコツ #こむぎ #いぬすたぐらむ",
+  "script": [
+    {
+      "id": "hook",
+      "section": "hook",
+      "narration": "説明を読んでも、むずかしくてピンとこないこと、ない？",
+      "screen_text": "説明が\nピンとこない？",
+      "bg_color": "0xFF6F61"
+    },
+    {
+      "id": "problem_1",
+      "section": "problem",
+      "narration": "言葉の意味は分かっても、どんな感じなのかが、つかめないんだよね。",
+      "screen_text": null,
+      "bg_color": "0x4A90D9"
+    },
+    {
+      "id": "problem_2",
+      "section": "problem",
+      "narration": "そんなときは、エーアイに、たとえ話で説明して、と頼んでみてね。",
+      "screen_text": "たとえ話で説明して",
+      "bg_color": "0x4A90D9"
+    },
+    {
+      "id": "example_1",
+      "section": "example",
+      "narration": "身近なものにたとえて、と付け足すと、ぐっとイメージしやすくなるよ。",
+      "screen_text": "身近なものにたとえる",
+      "bg_color": "0x3FB68A"
+    },
+    {
+      "id": "example_2",
+      "section": "example",
+      "narration": "料理や買い物など、好きなことにたとえて、と頼むのもおすすめだよ。",
+      "screen_text": "好きなことにたとえる",
+      "bg_color": "0x3FB68A"
+    },
+    {
+      "id": "example_3",
+      "section": "example",
+      "narration": "ただ、たとえはあくまでイメージだから、細かいところは元の説明で確かめてね。",
+      "screen_text": "細かいところは確かめる",
+      "bg_color": "0x3FB68A"
+    },
+    {
+      "id": "conclusion",
+      "section": "conclusion",
+      "narration": "つまり、たとえ話は、むずかしいことへの入り口になってくれるんだよね。",
+      "screen_text": "たとえ話で\nイメージしよう！",
+      "bg_color": "0x8B6FD9"
+    },
+    {
+      "id": "cta",
+      "section": "cta",
+      "narration": "今日から使えるから、忘れないうちに保存しといてね！",
+      "screen_text": "保存して\n後で見返してね",
+      "bg_color": "0xFF6F61"
+    }
+  ]
+}

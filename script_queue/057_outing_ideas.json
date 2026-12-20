@@ -1,0 +1,64 @@
+{
+  "video_slug": "outing_ideas",
+  "video_title": "おでかけ先の候補を出してもらう",
+  "caption": "休みの日、どこに出かけようか、なかなか決まらないこと、ない？🚶\n\n実はそれ、AIに条件を伝えると、おでかけのアイデアを出してもらえるなんです。\n\n📝 おでかけ相談のコツ\n・誰と行くか、移動の時間、雨でも行けるかを伝える\n・「公園」「博物館」など場所の種類で案をもらう\n・営業時間や料金は、出かける前に公式の情報で確かめる\n\n候補を出してもらうと、休みの日の楽しみが広がります🐾\n\n保存しておいて、次におでかけ先に迷ったときの参考にしてね！",
+  "hashtags": "#AI活用術 #ChatGPT活用 #プロンプトのコツ #こむぎ #いぬすたぐらむ",
+  "script": [
+    {
+      "id": "hook",
+      "section": "hook",
+      "narration": "休みの日、どこに出かけようか、なかなか決まらないこと、ない？",
+      "screen_text": "おでかけ先が\n決まらない？",
+      "bg_color": "0xFF6F61"
+    },
+    {
+      "id": "problem_1",
+      "section": "problem",
+      "narration": "いつも同じところばかりで、新しい場所が思いつかないんだよね。",
+      "screen_text": null,
+      "bg_color": "0x4A90D9"
+    },
+    {
+      "id": "problem_2",
+      "section": "problem",
+      "narration": "そんなときは、エーアイに、おでかけのアイデアを出してもらうといいの。",
+      "screen_text": "アイデアを出してもらう",
+      "bg_color": "0x4A90D9"
+    },
+    {
+      "id": "example_1",
+      "section": "example",
+      "narration": "誰と行くか、移動の時間、雨でも行けるか、などの条件を伝えてね。",
+      "screen_text": "条件を伝える",
+      "bg_color": "0x3FB68A"
+    },
+    {
+      "id": "example_2",
+      "section": "example",
+      "narration": "公園や博物館のように、場所の種類で案をもらうのもおすすめだよ。",
+      "screen_text": "場所の種類で案をもらう",
+      "bg_color": "0x3FB68A"
+    },
+    {
+      "id": "example_3",
+      "section": "example",
+      "narration": "営業時間や料金は変わることがあるから、出かける前に公式の情報で確かめてね。",
+      "screen_text": "出かける前に確かめる",
+      "bg_color": "0x3FB68A"
+    },
+    {
+      "id": "conclusion",
+      "section": "conclusion",
+      "narration": "つまり、候補を出してもらうと、休みの日の楽しみが広がるんだよね。",
+      "screen_text": "休みの日を\nもっと楽しく！",
+      "bg_color": "0x8B6FD9"
+    },
+    {
+      "id": "cta",
+      "section": "cta",
+      "narration": "今日から使えるから、忘れないうちに保存しといてね！",
+      "screen_text": "保存して\n後で見返してね",
+      "bg_color": "0xFF6F61"
+    }
+  ]
+}

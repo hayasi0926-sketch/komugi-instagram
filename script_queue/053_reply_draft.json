@@ -1,0 +1,64 @@
+{
+  "video_slug": "reply_draft",
+  "video_title": "返事の下書きを作ってもらう",
+  "caption": "届いたメッセージに、どう返事をすればいいか迷うこと、ない？💬\n\n実はそれ、AIに下書きを作ってもらうと、返事がぐっと書きやすくなるなんです。\n\n📝 返事の下書きのコツ\n・相手の名前や連絡先は消してから伝える\n・「引き受けたい」など、自分の答えも伝える\n・そのまま送らず、自分らしく直してから送る\n\n下書きがあるだけで、返事を書くのが楽になります🐾\n\n保存しておいて、次に返事に迷ったときの参考にしてね！",
+  "hashtags": "#AI活用術 #ChatGPT活用 #プロンプトのコツ #こむぎ #いぬすたぐらむ",
+  "script": [
+    {
+      "id": "hook",
+      "section": "hook",
+      "narration": "届いたメッセージに、どう返事をすればいいか迷うこと、ない？",
+      "screen_text": "返事に\n迷っちゃう？",
+      "bg_color": "0xFF6F61"
+    },
+    {
+      "id": "problem_1",
+      "section": "problem",
+      "narration": "書いては消してをくり返して、気づいたら時間がたっちゃうんだよね。",
+      "screen_text": null,
+      "bg_color": "0x4A90D9"
+    },
+    {
+      "id": "problem_2",
+      "section": "problem",
+      "narration": "そんなときは、エーアイに、返事の下書きを作ってもらうといいの。",
+      "screen_text": "下書きを作ってもらう",
+      "bg_color": "0x4A90D9"
+    },
+    {
+      "id": "example_1",
+      "section": "example",
+      "narration": "まずは、相手の名前や連絡先を消してから、届いた内容を伝えてね。",
+      "screen_text": "名前や連絡先は消す",
+      "bg_color": "0x3FB68A"
+    },
+    {
+      "id": "example_2",
+      "section": "example",
+      "narration": "引き受けたい、とか、少し待ってほしい、とか、自分の答えも伝えてね。",
+      "screen_text": "自分の答えを伝える",
+      "bg_color": "0x3FB68A"
+    },
+    {
+      "id": "example_3",
+      "section": "example",
+      "narration": "できた下書きは、そのまま送らずに、自分らしく直してから送ってね。",
+      "screen_text": "自分らしく直して送る",
+      "bg_color": "0x3FB68A"
+    },
+    {
+      "id": "conclusion",
+      "section": "conclusion",
+      "narration": "つまり、下書きがあるだけで、返事を書くのがぐっと楽になるんだよね。",
+      "screen_text": "下書きで\n返事を楽に！",
+      "bg_color": "0x8B6FD9"
+    },
+    {
+      "id": "cta",
+      "section": "cta",
+      "narration": "今日から使えるから、忘れないうちに保存しといてね！",
+      "screen_text": "保存して\n後で見返してね",
+      "bg_color": "0xFF6F61"
+    }
+  ]
+}

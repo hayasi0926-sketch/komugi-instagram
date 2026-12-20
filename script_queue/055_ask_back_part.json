@@ -1,0 +1,64 @@
+{
+  "video_slug": "ask_back_part",
+  "video_title": "分からないところだけ聞き返す",
+  "caption": "AIの答えを読んで、一部だけよく分からないこと、ない？🤔\n\n実はそれ、分からないところだけを聞き返すと、ちゃんと分かるまで説明してもらえるなんです。\n\n📝 聞き返しのコツ\n・分からない言葉や文をそのまま書き写して聞く\n・「二つ目をもっとくわしく」と場所を伝える\n・それでも難しければ「もっとやさしく」と付け足す\n\n少しずつ聞き返せば、分かるまで付き合ってくれます🐾\n\n保存しておいて、次にAIの答えを読むときの参考にしてね！",
+  "hashtags": "#AI活用術 #ChatGPT活用 #プロンプトのコツ #こむぎ #いぬすたぐらむ",
+  "script": [
+    {
+      "id": "hook",
+      "section": "hook",
+      "narration": "エーアイの答えを読んで、一部だけよく分からないこと、ない？",
+      "screen_text": "一部だけ\n分からない？",
+      "bg_color": "0xFF6F61"
+    },
+    {
+      "id": "problem_1",
+      "section": "problem",
+      "narration": "全部聞き直すのは大変だから、ついそのままにしちゃうんだよね。",
+      "screen_text": null,
+      "bg_color": "0x4A90D9"
+    },
+    {
+      "id": "problem_2",
+      "section": "problem",
+      "narration": "そんなときは、分からないところだけを聞き返すのがコツなの。",
+      "screen_text": "そこだけ聞き返す",
+      "bg_color": "0x4A90D9"
+    },
+    {
+      "id": "example_1",
+      "section": "example",
+      "narration": "分からない言葉や文をそのまま書き写して、これってどういう意味？と聞いてね。",
+      "screen_text": "そのまま書き写す",
+      "bg_color": "0x3FB68A"
+    },
+    {
+      "id": "example_2",
+      "section": "example",
+      "narration": "二つ目のところをもっとくわしく、みたいに、場所を伝えるのもいいよ。",
+      "screen_text": "場所を伝える",
+      "bg_color": "0x3FB68A"
+    },
+    {
+      "id": "example_3",
+      "section": "example",
+      "narration": "それでも難しければ、もっとやさしく、と付け足してみてね。",
+      "screen_text": "もっとやさしく",
+      "bg_color": "0x3FB68A"
+    },
+    {
+      "id": "conclusion",
+      "section": "conclusion",
+      "narration": "つまり、少しずつ聞き返せば、ちゃんと分かるまで付き合ってくれるんだよね。",
+      "screen_text": "分かるまで\n聞き返そう！",
+      "bg_color": "0x8B6FD9"
+    },
+    {
+      "id": "cta",
+      "section": "cta",
+      "narration": "今日から使えるから、忘れないうちに保存しといてね！",
+      "screen_text": "保存して\n後で見返してね",
+      "bg_color": "0xFF6F61"
+    }
+  ]
+}

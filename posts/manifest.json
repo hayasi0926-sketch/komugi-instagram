@@ -631,11 +631,13 @@
       "id": 54,
       "slug": "conversation_topics",
       "topic": "会話のきっかけを考えてもらう",
-      "status": "ready",
+      "status": "posted",
       "videoPath": "videos/komugi_reel_conversation_topics.mp4",
       "caption": "久しぶりに会う人と、何を話せばいいか迷うこと、ない？💬\n\n実はそれ、AIに話題の候補を出してもらうと楽になるんです。\n\n📝 話題を考えてもらうコツ\n・相手との関係や、会う場面を伝える\n・「話しやすい話題をいくつか出して」と頼む\n・相手に合いそうなものを選んで使う\n\n話題の引き出しがあると、気持ちに余裕ができます🐾\n\n保存しておいて、次に会話のきっかけに迷ったときの参考にしてね！",
       "hashtags": "#AI活用術 #ChatGPT活用 #プロンプトのコツ #こむぎ #いぬすたぐらむ",
-      "renderedAt": "2026-12-21T20:57:37+00:00"
+      "renderedAt": "2026-12-21T20:57:37+00:00",
+      "postedAt": "2026-12-22T19:02:06.856Z",
+      "instagramMediaId": "18038604803884565"
     },
     {
       "id": 55,

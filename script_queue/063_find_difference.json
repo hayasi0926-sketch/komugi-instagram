@@ -1,0 +1,64 @@
+{
+  "video_slug": "find_difference",
+  "video_title": "似ているものの違いを聞く",
+  "caption": "似ている言葉やもの、どっちがどう違うのか分からないこと、ない？🤔\n\n実はそれ、AIに「違いを教えて」と聞くと、すっきり分かるんです。\n\n📝 違いを聞くコツ\n・比べたい二つをはっきり書く\n・「表にして違いを教えて」と頼む\n・使い分けの例も聞いてみる\n\n違いが分かると、迷わず使い分けられます🐾\n\n保存しておいて、次に似ているもので迷うときの参考にしてね！",
+  "hashtags": "#AI活用術 #ChatGPT活用 #プロンプトのコツ #こむぎ #いぬすたぐらむ",
+  "script": [
+    {
+      "id": "hook",
+      "section": "hook",
+      "narration": "似ている言葉やもの、どっちがどう違うのか分からないこと、ない？",
+      "screen_text": "どっちが\nどう違うの？",
+      "bg_color": "0xFF6F61"
+    },
+    {
+      "id": "problem_1",
+      "section": "problem",
+      "narration": "なんとなく同じに見えて、使い分けに迷っちゃうんだよね。",
+      "screen_text": null,
+      "bg_color": "0x4A90D9"
+    },
+    {
+      "id": "problem_2",
+      "section": "problem",
+      "narration": "そんなときは、エーアイに、二つの違いを聞いてみるといいの。",
+      "screen_text": "違いを聞いてみる",
+      "bg_color": "0x4A90D9"
+    },
+    {
+      "id": "example_1",
+      "section": "example",
+      "narration": "たとえば、比べたい二つをはっきり書いて、違いを表にして教えて、と頼んでみてね。",
+      "screen_text": "表にして比べる",
+      "bg_color": "0x3FB68A"
+    },
+    {
+      "id": "example_2",
+      "section": "example",
+      "narration": "どんなときにどっちを使うのか、使い分けの例も聞くと、ぐっと分かりやすいよ。",
+      "screen_text": "使い分けの例も",
+      "bg_color": "0x3FB68A"
+    },
+    {
+      "id": "example_3",
+      "section": "example",
+      "narration": "それでもピンとこなければ、もっとやさしく、と頼んでみてね。",
+      "screen_text": "もっとやさしく",
+      "bg_color": "0x3FB68A"
+    },
+    {
+      "id": "conclusion",
+      "section": "conclusion",
+      "narration": "つまり、違いが分かると、迷わず使い分けられるようになるんだよね。",
+      "screen_text": "違いが分かれば\n迷わない！",
+      "bg_color": "0x8B6FD9"
+    },
+    {
+      "id": "cta",
+      "section": "cta",
+      "narration": "今日から使えるから、忘れないうちに保存しといてね！",
+      "screen_text": "保存して\n後で見返してね",
+      "bg_color": "0xFF6F61"
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "video_slug": "point_out_mistake",
+  "video_title": "おかしいと思ったら伝えてみる",
+  "caption": "AIの答えを読んで、あれ？なんか違うかも、と思ったこと、ない？🧐\n\n実はそれ、おかしいと思ったところをそのまま伝えると、見直してもらえるんです。\n\n📝 違うと思ったときのコツ\n・どこがおかしいと思ったか、具体的に伝える\n・「もう一度確かめて」と頼む\n・大事なことは自分でも確かめる\n\n気づいたことを伝えるのも、上手な使い方のひとつです🐾\n\n保存しておいて、次に答えに違和感があるときの参考にしてね！",
+  "hashtags": "#AI活用術 #ChatGPT活用 #プロンプトのコツ #こむぎ #いぬすたぐらむ",
+  "script": [
+    {
+      "id": "hook",
+      "section": "hook",
+      "narration": "エーアイの答えを読んで、あれ、なんか違うかも、と思ったこと、ない？",
+      "screen_text": "なんか違うかも？",
+      "bg_color": "0xFF6F61"
+    },
+    {
+      "id": "problem_1",
+      "section": "problem",
+      "narration": "エーアイも間違えることがあるから、そのまま使うのはちょっと心配なんだよね。",
+      "screen_text": null,
+      "bg_color": "0x4A90D9"
+    },
+    {
+      "id": "problem_2",
+      "section": "problem",
+      "narration": "そんなときは、おかしいと思ったところを、そのまま伝えてみるといいの。",
+      "screen_text": "気づいたら伝える",
+      "bg_color": "0x4A90D9"
+    },
+    {
+      "id": "example_1",
+      "section": "example",
+      "narration": "たとえば、ここの説明が前と違う気がする、と具体的に伝えてみてね。",
+      "screen_text": "どこが違うか具体的に",
+      "bg_color": "0x3FB68A"
+    },
+    {
+      "id": "example_2",
+      "section": "example",
+      "narration": "もう一度確かめて、と頼めば、見直して答えを出し直してくれるよ。",
+      "screen_text": "もう一度確かめて",
+      "bg_color": "0x3FB68A"
+    },
+    {
+      "id": "example_3",
+      "section": "example",
+      "narration": "それでも、大事なことは、信頼できるところで自分でも確かめてね。",
+      "screen_text": "自分でも確かめる",
+      "bg_color": "0x3FB68A"
+    },
+    {
+      "id": "conclusion",
+      "section": "conclusion",
+      "narration": "つまり、気づいたことを伝えるのも、上手な使い方のひとつなんだよね。",
+      "screen_text": "違和感は\nそのまま伝えよう！",
+      "bg_color": "0x8B6FD9"
+    },
+    {
+      "id": "cta",
+      "section": "cta",
+      "narration": "今日から使えるから、忘れないうちに保存しといてね！",
+      "screen_text": "保存して\n後で見返してね",
+      "bg_color": "0xFF6F61"
+    }
+  ]
+}

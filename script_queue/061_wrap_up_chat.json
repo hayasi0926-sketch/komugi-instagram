@@ -1,0 +1,64 @@
+{
+  "video_slug": "wrap_up_chat",
+  "video_title": "話の最後にまとめてもらう",
+  "caption": "AIとたくさんやりとりしたあと、結局どうなったか分からなくなること、ない？🤔\n\n実はそれ、話の最後に「ここまでをまとめて」と頼むと、すっきり整理できるんです。\n\n📝 最後にまとめてもらうコツ\n・「ここまでの話をまとめて」と頼む\n・「決まったこと」と「まだのこと」に分けてもらう\n・まとめはメモに残しておく\n\n最後のひとことで、話の中身がちゃんと残ります🐾\n\n保存しておいて、次に長く相談するときの参考にしてね！",
+  "hashtags": "#AI活用術 #ChatGPT活用 #プロンプトのコツ #こむぎ #いぬすたぐらむ",
+  "script": [
+    {
+      "id": "hook",
+      "section": "hook",
+      "narration": "エーアイとたくさんやりとりしたあと、結局どうなったか分からなくなること、ない？",
+      "screen_text": "結局どうなった？",
+      "bg_color": "0xFF6F61"
+    },
+    {
+      "id": "problem_1",
+      "section": "problem",
+      "narration": "話が長くなると、大事なところがどこだったか、見失っちゃうんだよね。",
+      "screen_text": null,
+      "bg_color": "0x4A90D9"
+    },
+    {
+      "id": "problem_2",
+      "section": "problem",
+      "narration": "そんなときは、話の最後に、ここまでをまとめて、と頼むといいの。",
+      "screen_text": "最後にまとめてもらう",
+      "bg_color": "0x4A90D9"
+    },
+    {
+      "id": "example_1",
+      "section": "example",
+      "narration": "たとえば、決まったことと、まだ決まっていないことに分けてまとめて、と頼んでみてね。",
+      "screen_text": "決まったこと\nまだのこと",
+      "bg_color": "0x3FB68A"
+    },
+    {
+      "id": "example_2",
+      "section": "example",
+      "narration": "次にやることも書いてもらうと、何から始めればいいかすぐ分かるよ。",
+      "screen_text": "次にやることも",
+      "bg_color": "0x3FB68A"
+    },
+    {
+      "id": "example_3",
+      "section": "example",
+      "narration": "まとめてもらったら、メモに残しておくと、あとで見返せて便利だよ。",
+      "screen_text": "メモに残す",
+      "bg_color": "0x3FB68A"
+    },
+    {
+      "id": "conclusion",
+      "section": "conclusion",
+      "narration": "つまり、最後のひとことで、話の中身がちゃんと残るんだよね。",
+      "screen_text": "最後に\nまとめてもらおう！",
+      "bg_color": "0x8B6FD9"
+    },
+    {
+      "id": "cta",
+      "section": "cta",
+      "narration": "今日から使えるから、忘れないうちに保存しといてね！",
+      "screen_text": "保存して\n後で見返してね",
+      "bg_color": "0xFF6F61"
+    }
+  ]
+}

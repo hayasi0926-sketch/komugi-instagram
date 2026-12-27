@@ -1,0 +1,64 @@
+{
+  "video_slug": "word_games",
+  "video_title": "言葉遊びの相手になってもらう",
+  "caption": "ちょっとした空き時間、なにか楽しいことしたいなって思うこと、ない？😊\n\n実はそれ、AIはしりとりやなぞなぞの相手にもなってくれるんです。\n\n📝 言葉遊びを楽しむコツ\n・「しりとりしよう」と気軽に話しかける\n・「子どもでも分かるなぞなぞを出して」と頼む\n・ルールは最初にはっきり伝える\n\n遊びながら話しかければ、AIにもだんだん慣れていきます🐾\n\n保存しておいて、次に空き時間ができたときの参考にしてね！",
+  "hashtags": "#AI活用術 #ChatGPT活用 #プロンプトのコツ #こむぎ #いぬすたぐらむ",
+  "script": [
+    {
+      "id": "hook",
+      "section": "hook",
+      "narration": "ちょっとした空き時間、なにか楽しいことしたいなって思うこと、ない？",
+      "screen_text": "空き時間\nなにしよう？",
+      "bg_color": "0xFF6F61"
+    },
+    {
+      "id": "problem_1",
+      "section": "problem",
+      "narration": "エーアイって、調べものや仕事だけに使うものだと思っちゃうんだよね。",
+      "screen_text": null,
+      "bg_color": "0x4A90D9"
+    },
+    {
+      "id": "problem_2",
+      "section": "problem",
+      "narration": "でも実は、しりとりやなぞなぞの相手にもなってくれるの。",
+      "screen_text": "遊び相手にもなる",
+      "bg_color": "0x4A90D9"
+    },
+    {
+      "id": "example_1",
+      "section": "example",
+      "narration": "たとえば、しりとりしよう、と気軽に話しかけてみてね。",
+      "screen_text": "しりとりしよう",
+      "bg_color": "0x3FB68A"
+    },
+    {
+      "id": "example_2",
+      "section": "example",
+      "narration": "子どもでも分かるなぞなぞを出して、と頼めば、家族みんなで楽しめるよ。",
+      "screen_text": "家族でなぞなぞ",
+      "bg_color": "0x3FB68A"
+    },
+    {
+      "id": "example_3",
+      "section": "example",
+      "narration": "ルールがずれることもあるから、最初にはっきり伝えておくといいよ。",
+      "screen_text": "ルールは最初に",
+      "bg_color": "0x3FB68A"
+    },
+    {
+      "id": "conclusion",
+      "section": "conclusion",
+      "narration": "つまり、遊びながら話しかければ、エーアイにもだんだん慣れていけるんだよね。",
+      "screen_text": "遊びながら\n慣れていこう！",
+      "bg_color": "0x8B6FD9"
+    },
+    {
+      "id": "cta",
+      "section": "cta",
+      "narration": "今日から使えるから、忘れないうちに保存しといてね！",
+      "screen_text": "保存して\n後で見返してね",
+      "bg_color": "0xFF6F61"
+    }
+  ]
+}

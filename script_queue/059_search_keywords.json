@@ -1,0 +1,64 @@
+{
+  "video_slug": "search_keywords",
+  "video_title": "調べるための言葉を教えてもらう",
+  "caption": "調べたいのに、何て検索すればいいか分からないこと、ない？🔍\n\n実はそれ、AIに「調べるための言葉」を教えてもらうと、探しやすくなるんです。\n\n📝 調べる言葉を聞くコツ\n・困っていることをそのまま話してみる\n・「調べるときの言葉を教えて」と頼む\n・見つけた情報は信頼できるところで確かめる\n\n言葉が分かれば、調べものの入り口が見つかります🐾\n\n保存しておいて、次に何かを調べるときの参考にしてね！",
+  "hashtags": "#AI活用術 #ChatGPT活用 #プロンプトのコツ #こむぎ #いぬすたぐらむ",
+  "script": [
+    {
+      "id": "hook",
+      "section": "hook",
+      "narration": "調べたいのに、何て検索すればいいか分からないこと、ない？",
+      "screen_text": "何て調べれば\nいいの？",
+      "bg_color": "0xFF6F61"
+    },
+    {
+      "id": "problem_1",
+      "section": "problem",
+      "narration": "名前も分からないと、どんな言葉で探せばいいか迷っちゃうんだよね。",
+      "screen_text": null,
+      "bg_color": "0x4A90D9"
+    },
+    {
+      "id": "problem_2",
+      "section": "problem",
+      "narration": "そんなときは、エーアイに、調べるための言葉を教えてもらうといいの。",
+      "screen_text": "調べる言葉を聞く",
+      "bg_color": "0x4A90D9"
+    },
+    {
+      "id": "example_1",
+      "section": "example",
+      "narration": "たとえば、困っていることをそのまま話して、調べるときの言葉を教えて、と頼んでみてね。",
+      "screen_text": "困りごとをそのまま",
+      "bg_color": "0x3FB68A"
+    },
+    {
+      "id": "example_2",
+      "section": "example",
+      "narration": "いくつか出してもらえば、その言葉で検索して、自分に合う情報を探せるよ。",
+      "screen_text": "出た言葉で検索",
+      "bg_color": "0x3FB68A"
+    },
+    {
+      "id": "example_3",
+      "section": "example",
+      "narration": "見つけた情報は、公式のページなど、信頼できるところで確かめてね。",
+      "screen_text": "信頼できる所で確認",
+      "bg_color": "0x3FB68A"
+    },
+    {
+      "id": "conclusion",
+      "section": "conclusion",
+      "narration": "つまり、言葉が分かれば、調べものの入り口が見つかるんだよね。",
+      "screen_text": "言葉が分かれば\n探しやすい！",
+      "bg_color": "0x8B6FD9"
+    },
+    {
+      "id": "cta",
+      "section": "cta",
+      "narration": "今日から使えるから、忘れないうちに保存しといてね！",
+      "screen_text": "保存して\n後で見返してね",
+      "bg_color": "0xFF6F61"
+    }
+  ]
+}

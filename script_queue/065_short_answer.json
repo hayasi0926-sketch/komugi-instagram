@@ -1,0 +1,64 @@
+{
+  "video_slug": "short_answer",
+  "video_title": "長すぎる答えは短くしてもらう",
+  "caption": "AIの答えが長すぎて、読むのが大変だったこと、ない？😵\n\n実はそれ、「短くして」とひとこと頼むだけで、ぐっと読みやすくなるんです。\n\n📝 答えを短くするコツ\n・「三行くらいで」と長さを伝える\n・「大事なところだけ」と頼む\n・足りなければ「くわしく」と聞き直す\n\nちょうどいい長さは、自分で選んでいいんです🐾\n\n保存しておいて、次に長い答えにとまどうときの参考にしてね！",
+  "hashtags": "#AI活用術 #ChatGPT活用 #プロンプトのコツ #こむぎ #いぬすたぐらむ",
+  "script": [
+    {
+      "id": "hook",
+      "section": "hook",
+      "narration": "エーアイの答えが長すぎて、読むのが大変だったこと、ない？",
+      "screen_text": "答えが\n長すぎる？",
+      "bg_color": "0xFF6F61"
+    },
+    {
+      "id": "problem_1",
+      "section": "problem",
+      "narration": "知りたいのはひとことなのに、たくさん書かれると疲れちゃうんだよね。",
+      "screen_text": null,
+      "bg_color": "0x4A90D9"
+    },
+    {
+      "id": "problem_2",
+      "section": "problem",
+      "narration": "そんなときは、エーアイに、短くして、と頼めばいいの。",
+      "screen_text": "短くしてと頼む",
+      "bg_color": "0x4A90D9"
+    },
+    {
+      "id": "example_1",
+      "section": "example",
+      "narration": "たとえば、三行くらいで、と長さを伝えると、ぐっと読みやすくなるよ。",
+      "screen_text": "三行くらいで",
+      "bg_color": "0x3FB68A"
+    },
+    {
+      "id": "example_2",
+      "section": "example",
+      "narration": "大事なところだけ教えて、と頼むのもおすすめだよ。要点がすぐに分かるの。",
+      "screen_text": "大事なところだけ",
+      "bg_color": "0x3FB68A"
+    },
+    {
+      "id": "example_3",
+      "section": "example",
+      "narration": "短すぎて足りなければ、そこをくわしく、と聞き直せば大丈夫だよ。",
+      "screen_text": "足りなければ\nくわしく",
+      "bg_color": "0x3FB68A"
+    },
+    {
+      "id": "conclusion",
+      "section": "conclusion",
+      "narration": "つまり、ちょうどいい長さは、自分で選んでいいんだよね。",
+      "screen_text": "長さは\n自分で選ぼう！",
+      "bg_color": "0x8B6FD9"
+    },
+    {
+      "id": "cta",
+      "section": "cta",
+      "narration": "今日から使えるから、忘れないうちに保存しといてね！",
+      "screen_text": "保存して\n後で見返してね",
+      "bg_color": "0xFF6F61"
+    }
+  ]
+}

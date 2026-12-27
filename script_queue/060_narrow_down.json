@@ -1,0 +1,64 @@
+{
+  "video_slug": "narrow_down",
+  "video_title": "候補を少しに絞ってもらう",
+  "caption": "選べるものが多すぎて、なかなか決められないこと、ない？😵\n\n実はそれ、AIに条件を伝えて候補を絞ってもらうと、選びやすくなるんです。\n\n📝 候補を絞るコツ\n・候補と、自分が大事にしたいことを伝える\n・「三つくらいに絞って」と頼む\n・最後に決めるのは自分\n\n候補が少なくなれば、落ち着いて選べます🐾\n\n保存しておいて、次に何かを選ぶときの参考にしてね！",
+  "hashtags": "#AI活用術 #ChatGPT活用 #プロンプトのコツ #こむぎ #いぬすたぐらむ",
+  "script": [
+    {
+      "id": "hook",
+      "section": "hook",
+      "narration": "選べるものが多すぎて、なかなか決められないこと、ない？",
+      "screen_text": "多すぎて\n決められない？",
+      "bg_color": "0xFF6F61"
+    },
+    {
+      "id": "problem_1",
+      "section": "problem",
+      "narration": "全部よさそうに見えて、見比べているうちに疲れちゃうんだよね。",
+      "screen_text": null,
+      "bg_color": "0x4A90D9"
+    },
+    {
+      "id": "problem_2",
+      "section": "problem",
+      "narration": "そんなときは、エーアイに、候補を少しに絞ってもらうといいの。",
+      "screen_text": "候補を絞ってもらう",
+      "bg_color": "0x4A90D9"
+    },
+    {
+      "id": "example_1",
+      "section": "example",
+      "narration": "たとえば、候補と、自分が大事にしたいことを書いて、三つくらいに絞って、と頼んでみてね。",
+      "screen_text": "三つくらいに絞って",
+      "bg_color": "0x3FB68A"
+    },
+    {
+      "id": "example_2",
+      "section": "example",
+      "narration": "なぜその三つなのか、理由も一緒に聞くと、自分の気持ちも整理できるよ。",
+      "screen_text": "理由も一緒に聞く",
+      "bg_color": "0x3FB68A"
+    },
+    {
+      "id": "example_3",
+      "section": "example",
+      "narration": "でも、最後に決めるのは自分だから、気になるところは自分で確かめてね。",
+      "screen_text": "決めるのは自分",
+      "bg_color": "0x3FB68A"
+    },
+    {
+      "id": "conclusion",
+      "section": "conclusion",
+      "narration": "つまり、候補が少なくなれば、落ち着いて選べるようになるんだよね。",
+      "screen_text": "少なくすれば\n選びやすい！",
+      "bg_color": "0x8B6FD9"
+    },
+    {
+      "id": "cta",
+      "section": "cta",
+      "narration": "今日から使えるから、忘れないうちに保存しといてね！",
+      "screen_text": "保存して\n後で見返してね",
+      "bg_color": "0xFF6F61"
+    }
+  ]
+}
